@@ -2,13 +2,21 @@
 
 A prospect fills in a short form, gets a requirements document back, and is saved as a lead.
 
-## The problem it solves
+![The tool running on its sample data](docs/demo.gif)
 
-A small app studio that wrote a requirements document for every prospect and had no free channel bringing in leads.
+## Why this is useful
 
-## Run it
+**Who it is for.** Agencies, studios and freelancers who quote custom work.
 
-Open it on a screen (the easy way):
+**What goes wrong by hand.** The first call with a prospect is spent collecting basics, and the brief gets written late at night. Prospects who wait days for a reply go to whoever answered first.
+
+**What changes.** The prospect gets a useful document minutes after filling in the form. You get a lead with a budget, a deadline and a list of the exact questions to settle before quoting.
+
+The studio in the original story reported 500 to 800 extra leads a month from a tool like this. That figure is theirs, from their published case study, not a promise about your business.
+
+![Three jobs done by hand become outputs made automatically](docs/how-it-works.svg)
+
+## Try it in one minute
 
 ```bash
 python3 app.py
@@ -16,13 +24,7 @@ python3 app.py
 
 Your browser opens a page with the sample data on the left. Change anything, press **Run the automation**, and the files it makes appear on the right. Nothing leaves your computer.
 
-Or run it in the terminal:
-
-```bash
-python3 run.py
-```
-
-It needs Python 3.9 or newer and nothing else. It reads the files in `sample/` and writes to `out/`.
+Or run it in the terminal with `python3 run.py`. It needs Python 3.9 or newer and nothing else. It reads `sample/` and writes to `out/`.
 
 ## What you get
 
@@ -30,19 +32,16 @@ It needs Python 3.9 or newer and nothing else. It reads the files in `sample/` a
 - `out/leads.csv`: the lead, added as a new row on every run
 - `out/brief.eml`: the email to the prospect with their brief
 
-## To use it for real
+## When the data is messy
 
-Put the form on a website and email the brief to the prospect.
+- A form with gaps gets one plain sentence saying what is missing, not an error dump.
+- Lists can be typed as a list or as `a, b, c` on one line.
+- Running it twice for the same prospect saves the lead once.
+- A company name with odd characters still gets a safe file name.
 
 ## Sending the emails
 
-Emails are saved as drafts (`.eml` files you can open in any mail app). To send them from your own mail account:
-
-```bash
-python3 send.py --dry-run
-```
-
-That lists what would be sent. Set `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` (see the top of `send.py`), then run `python3 send.py`. Without those, nothing is ever sent.
+Emails are saved as drafts (`.eml` files you can open in any mail app). `python3 send.py --dry-run` lists what would be sent. To send from your own mail account, set `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` (see the top of `send.py`) and run `python3 send.py`. Without those, nothing is ever sent.
 
 ## Check that it works
 
@@ -50,12 +49,16 @@ That lists what would be sent. Set `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `SM
 python3 -m unittest discover tests
 ```
 
-Four end-to-end checks: every output is made, a second run is safe, nothing is sent without a mail account, and the screen runs the tool.
+## To use it for real
+
+Put the form on a website and email the brief to the prospect.
 
 ## Where the idea comes from
 
 This is my own demo build of the kind of automation described in a published case study: Sommo (built in-house with Make). [Read their story](https://www.make.com/success-stories/sommo-make-powers-extra-leads).
 
 I did not build their system and have not worked with them. The sample data here is made up.
+
+More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
 More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
