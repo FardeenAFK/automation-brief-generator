@@ -1,0 +1,27 @@
+{
+  "name": "Priya Nair",
+  "email": "priya@example.com",
+  "company": "Loop Fitness",
+  "idea": "A booking app for small gyms where members reserve classes and pay monthly",
+  "users": [
+    "gym owners",
+    "members"
+  ],
+  "must_have": [
+    "class timetable",
+    "member sign-up and login",
+    "monthly card payments",
+    "owner dashboard with attendance"
+  ],
+  "nice_to_have": [
+    "waiting list",
+    "push reminders"
+  ],
+  "platforms": [
+    "iOS",
+    "Android",
+    "web admin"
+  ],
+  "deadline": "2027-03-01",
+  "budget": "15000-25000"
+}
