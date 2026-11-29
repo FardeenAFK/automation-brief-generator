@@ -12,7 +12,7 @@ A prospect fills in a short form, gets a requirements document back, and is save
 
 **What changes.** The prospect gets a useful document minutes after filling in the form. You get a lead with a budget, a deadline and a list of the exact questions to settle before quoting.
 
-The studio in the original story reported 500 to 800 extra leads a month from a tool like this. That figure is theirs, from their published case study, not a promise about your business.
+The studio in the original story reported 500 to 800 extra leads a month from a tool like this. That figure is theirs, from what they have published, not a promise about your business.
 
 ![Three jobs done by hand become outputs made automatically](docs/how-it-works.svg)
 
@@ -58,6 +58,8 @@ Put the form on a website and email the brief to the prospect.
 This is my own demo build of the kind of automation described in a published case study: Sommo (built in-house with Make). [Read their story](https://www.make.com/success-stories/sommo-make-powers-extra-leads).
 
 I did not build their system and have not worked with them. The sample data here is made up.
+
+More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
 More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
